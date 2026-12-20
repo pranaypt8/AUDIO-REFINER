@@ -1,0 +1,5 @@
+{
+  "preset": "Vocal Dataset Standard",
+  "processing": {"format": "wav", "sample_rate": 48000, "channels": 1, "bit_depth": 24, "remove_metadata": true, "inspect_chunks": true},
+  "qc": {"peak": true, "clipping": true, "silence": true, "anomalies": true, "duration": true, "dc_offset": true, "integrity": true, "near_clip_dbfs": -1.0, "clip_sample": 0.999, "silence_threshold_dbfs": -60.0, "min_silence_seconds": 0.25, "max_peak_dbfs": -1.0, "min_duration_seconds": 0.1, "max_duration_seconds": 3600, "max_dc_offset": 0.01, "accepted_sample_rates": [16000, 22050, 44100, 48000, 96000], "accepted_bit_depths": [16, 24, 32], "accepted_channels": [1, 2]}
+}
